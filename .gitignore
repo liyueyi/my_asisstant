@@ -1,4 +1,6 @@
 .DS_Store
+# 用户原图只保存在本地，不随规则提交
+/attachments/
 # .workbuddy/ 由 WorkBuddy 自己管理，可能写入账号授权信息；只保留手写的技能入口
 .workbuddy/*
 !.workbuddy/skills/
