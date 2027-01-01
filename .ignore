@@ -1,0 +1,6 @@
+# 让搜索工具（ripgrep 及遵循 .ignore 的工具）也能检索到本地记录。
+# raw/、memory/、summaries/ 下的 .gitignore 仅用于阻止记录进入 Git，
+# 但默认会被搜索工具跳过；这里的否定规则优先级更高，只恢复 .md 文件的搜索。
+!raw/*.md
+!memory/**/*.md
+!summaries/**/*.md
